@@ -1,0 +1,1199 @@
+2026-07-24 00:10:02 [INF] Application Starting...
+2026-07-24 00:10:03 [FTL] Application terminated unexpectedly.
+Microsoft.Extensions.Hosting.HostAbortedException: The host was aborted.
+   at Microsoft.Extensions.Hosting.HostFactoryResolver.HostingListener.ThrowHostAborted()
+   at Microsoft.Extensions.Hosting.HostFactoryResolver.HostingListener.OnNext(KeyValuePair`2 value)
+   at System.Diagnostics.DiagnosticListener.Write(String name, Object value)
+   at System.Diagnostics.DiagnosticSource.Write[T](String name, T value)
+   at Microsoft.Extensions.Hosting.HostBuilder.ResolveHost(IServiceProvider serviceProvider, DiagnosticListener diagnosticListener)
+   at Microsoft.Extensions.Hosting.HostApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.WebApplicationBuilder.Build()
+   at Program.<Main>$(String[] args) in C:\Users\seeni\source\repos\MVCAuthenticationDemo\MVCAuthenticationDemo\Program.cs:line 65
+2026-07-24 00:10:03 [INF] Application Closed.
+2026-07-24 00:13:56 [INF] Application Starting...
+2026-07-24 00:13:56 [FTL] Application terminated unexpectedly.
+Microsoft.Extensions.Hosting.HostAbortedException: The host was aborted.
+   at Microsoft.Extensions.Hosting.HostFactoryResolver.HostingListener.ThrowHostAborted()
+   at Microsoft.Extensions.Hosting.HostFactoryResolver.HostingListener.OnNext(KeyValuePair`2 value)
+   at System.Diagnostics.DiagnosticListener.Write(String name, Object value)
+   at System.Diagnostics.DiagnosticSource.Write[T](String name, T value)
+   at Microsoft.Extensions.Hosting.HostBuilder.ResolveHost(IServiceProvider serviceProvider, DiagnosticListener diagnosticListener)
+   at Microsoft.Extensions.Hosting.HostApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.WebApplicationBuilder.Build()
+   at Program.<Main>$(String[] args) in C:\Users\seeni\source\repos\MVCAuthenticationDemo\MVCAuthenticationDemo\Program.cs:line 63
+2026-07-24 00:13:56 [INF] Application Closed.
+2026-07-24 00:16:07 [INF] Application Starting...
+2026-07-24 00:16:07 [FTL] Application terminated unexpectedly.
+Microsoft.Extensions.Hosting.HostAbortedException: The host was aborted.
+   at Microsoft.Extensions.Hosting.HostFactoryResolver.HostingListener.ThrowHostAborted()
+   at Microsoft.Extensions.Hosting.HostFactoryResolver.HostingListener.OnNext(KeyValuePair`2 value)
+   at System.Diagnostics.DiagnosticListener.Write(String name, Object value)
+   at System.Diagnostics.DiagnosticSource.Write[T](String name, T value)
+   at Microsoft.Extensions.Hosting.HostBuilder.ResolveHost(IServiceProvider serviceProvider, DiagnosticListener diagnosticListener)
+   at Microsoft.Extensions.Hosting.HostApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.WebApplicationBuilder.Build()
+   at Program.<Main>$(String[] args) in C:\Users\seeni\source\repos\MVCAuthenticationDemo\MVCAuthenticationDemo\Program.cs:line 63
+2026-07-24 00:16:07 [INF] Application Closed.
+2026-07-24 00:16:25 [INF] Application Starting...
+2026-07-24 00:16:26 [FTL] Application terminated unexpectedly.
+Microsoft.Extensions.Hosting.HostAbortedException: The host was aborted.
+   at Microsoft.Extensions.Hosting.HostFactoryResolver.HostingListener.ThrowHostAborted()
+   at Microsoft.Extensions.Hosting.HostFactoryResolver.HostingListener.OnNext(KeyValuePair`2 value)
+   at System.Diagnostics.DiagnosticListener.Write(String name, Object value)
+   at System.Diagnostics.DiagnosticSource.Write[T](String name, T value)
+   at Microsoft.Extensions.Hosting.HostBuilder.ResolveHost(IServiceProvider serviceProvider, DiagnosticListener diagnosticListener)
+   at Microsoft.Extensions.Hosting.HostApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.WebApplicationBuilder.Build()
+   at Program.<Main>$(String[] args) in C:\Users\seeni\source\repos\MVCAuthenticationDemo\MVCAuthenticationDemo\Program.cs:line 63
+2026-07-24 00:16:26 [INF] Application Closed.
+2026-07-24 00:17:02 [INF] Application Starting...
+2026-07-24 00:17:05 [INF] User profile is available. Using 'C:\Users\seeni\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-24 00:17:05 [INF] Now listening on: https://localhost:7101
+2026-07-24 00:17:05 [INF] Now listening on: http://localhost:5273
+2026-07-24 00:17:06 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-24 00:17:06 [INF] Hosting environment: Development
+2026-07-24 00:17:06 [INF] Content root path: C:\Users\seeni\source\repos\MVCAuthenticationDemo\MVCAuthenticationDemo
+2026-07-24 00:17:08 [INF] Request starting HTTP/2 GET https://localhost:7101/ - null null
+2026-07-24 00:17:08 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 00:17:08 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 00:18:00 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo) in 51566.0729ms
+2026-07-24 00:18:00 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 00:18:00 [ERR] An unhandled exception has occurred while executing the request.
+System.ArgumentNullException: Value cannot be null. (Parameter 'logger')
+   at System.ThrowHelper.Throw(String paramName)
+   at System.ThrowHelper.ThrowIfNull(Object argument, String paramName)
+   at Microsoft.Extensions.Logging.LoggerExtensions.Log(ILogger logger, LogLevel logLevel, EventId eventId, Exception exception, String message, Object[] args)
+   at Microsoft.Extensions.Logging.LoggerExtensions.Log(ILogger logger, LogLevel logLevel, String message, Object[] args)
+   at Microsoft.Extensions.Logging.LoggerExtensions.LogInformation(ILogger logger, String message, Object[] args)
+   at MVCAuthenticationDemo.Controllers.AccountController.Login() in C:\Users\seeni\source\repos\MVCAuthenticationDemo\MVCAuthenticationDemo\Controllers\AccountController.cs:line 104
+   at lambda_method1(Closure, Object, Object[])
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.SyncActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeActionMethodAsync()
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeNextActionFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-07-24 00:18:00 [INF] Request finished HTTP/2 GET https://localhost:7101/ - 500 null text/html; charset=utf-8 52301.5354ms
+2026-07-24 00:18:00 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 00:18:00 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 00:18:00 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 11.6019ms
+2026-07-24 00:18:00 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 171.8395ms
+2026-07-24 00:20:22 [INF] Application Starting...
+2026-07-24 00:20:23 [INF] User profile is available. Using 'C:\Users\seeni\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-24 00:20:24 [INF] Now listening on: https://localhost:7101
+2026-07-24 00:20:24 [INF] Now listening on: http://localhost:5273
+2026-07-24 00:20:24 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-24 00:20:24 [INF] Hosting environment: Development
+2026-07-24 00:20:24 [INF] Content root path: C:\Users\seeni\source\repos\MVCAuthenticationDemo\MVCAuthenticationDemo
+2026-07-24 00:20:24 [INF] Request starting HTTP/2 GET https://localhost:7101/ - null null
+2026-07-24 00:20:25 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 00:20:25 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 00:20:25 [INF] Login page opened.
+2026-07-24 00:20:25 [INF] Executing ViewResult, running view Login.
+2026-07-24 00:20:26 [INF] Executed ViewResult - view Login executed in 463.595ms.
+2026-07-24 00:20:26 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo) in 899.4621ms
+2026-07-24 00:20:26 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 00:20:26 [INF] Request finished HTTP/2 GET https://localhost:7101/ - 200 null text/html; charset=utf-8 1226.62ms
+2026-07-24 00:20:26 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 00:20:26 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 00:20:26 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 8.6754ms
+2026-07-24 00:20:26 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 58.1065ms
+2026-07-24 00:20:31 [INF] Request starting HTTP/2 GET https://localhost:7101/Account/Register - null null
+2026-07-24 00:20:31 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 00:20:31 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 00:20:31 [INF] Register page opened.
+2026-07-24 00:20:31 [INF] Executing ViewResult, running view Register.
+2026-07-24 00:20:31 [INF] Executed ViewResult - view Register executed in 59.1813ms.
+2026-07-24 00:20:31 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo) in 78.0231ms
+2026-07-24 00:20:31 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 00:20:31 [INF] Request finished HTTP/2 GET https://localhost:7101/Account/Register - 200 null text/html; charset=utf-8 98.4522ms
+2026-07-24 00:20:31 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 00:20:31 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 00:20:31 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 2.7521ms
+2026-07-24 00:20:31 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 24.4332ms
+2026-07-24 00:21:55 [INF] Application Starting...
+2026-07-24 00:21:56 [INF] User profile is available. Using 'C:\Users\seeni\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-24 00:21:57 [INF] Now listening on: https://localhost:7101
+2026-07-24 00:21:57 [INF] Now listening on: http://localhost:5273
+2026-07-24 00:21:57 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-24 00:21:57 [INF] Hosting environment: Development
+2026-07-24 00:21:57 [INF] Content root path: C:\Users\seeni\source\repos\MVCAuthenticationDemo\MVCAuthenticationDemo
+2026-07-24 00:21:57 [INF] Request starting HTTP/2 GET https://localhost:7101/ - null null
+2026-07-24 00:21:58 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 00:21:58 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 00:21:58 [INF] Login page opened.
+2026-07-24 00:21:58 [INF] Executing ViewResult, running view Login.
+2026-07-24 00:21:58 [INF] Executed ViewResult - view Login executed in 320.1294ms.
+2026-07-24 00:21:58 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo) in 597.9738ms
+2026-07-24 00:21:58 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 00:21:58 [INF] Request finished HTTP/2 GET https://localhost:7101/ - 200 null text/html; charset=utf-8 912.6749ms
+2026-07-24 00:21:58 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 00:21:58 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 00:21:58 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 8.6994ms
+2026-07-24 00:21:58 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 78.5344ms
+2026-07-24 00:23:05 [INF] Request starting HTTP/2 GET https://localhost:7101/Account/Register - null null
+2026-07-24 00:23:05 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 00:23:05 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 00:23:05 [INF] Register page opened.
+2026-07-24 00:23:05 [INF] Executing ViewResult, running view Register.
+2026-07-24 00:23:05 [INF] Executed ViewResult - view Register executed in 74.4074ms.
+2026-07-24 00:23:05 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo) in 102.4982ms
+2026-07-24 00:23:05 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 00:23:05 [INF] Request finished HTTP/2 GET https://localhost:7101/Account/Register - 200 null text/html; charset=utf-8 155.2772ms
+2026-07-24 00:23:05 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 00:23:05 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 00:23:05 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 2.1105ms
+2026-07-24 00:23:05 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 23.8747ms
+2026-07-24 00:24:38 [INF] Application Starting...
+2026-07-24 00:24:40 [INF] User profile is available. Using 'C:\Users\seeni\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-24 00:24:40 [INF] Now listening on: https://localhost:7101
+2026-07-24 00:24:40 [INF] Now listening on: http://localhost:5273
+2026-07-24 00:24:40 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-24 00:24:40 [INF] Hosting environment: Development
+2026-07-24 00:24:40 [INF] Content root path: C:\Users\seeni\source\repos\MVCAuthenticationDemo\MVCAuthenticationDemo
+2026-07-24 00:24:40 [INF] Request starting HTTP/2 GET https://localhost:7101/ - null null
+2026-07-24 00:24:40 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 00:24:40 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 00:24:41 [INF] Login page opened.
+2026-07-24 00:24:41 [INF] Executing ViewResult, running view Login.
+2026-07-24 00:24:41 [INF] Executed ViewResult - view Login executed in 194.038ms.
+2026-07-24 00:24:41 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo) in 371.374ms
+2026-07-24 00:24:41 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 00:24:41 [INF] Request finished HTTP/2 GET https://localhost:7101/ - 200 null text/html; charset=utf-8 651.3381ms
+2026-07-24 00:24:41 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 00:24:41 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 00:24:41 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 9.1286ms
+2026-07-24 00:24:41 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 75.0058ms
+2026-07-24 00:24:47 [INF] Request starting HTTP/2 GET https://localhost:7101/Account/Register - null null
+2026-07-24 00:24:47 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 00:24:47 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 00:24:47 [INF] Register page opened.
+2026-07-24 00:24:47 [INF] Executing ViewResult, running view Register.
+2026-07-24 00:24:47 [INF] Executed ViewResult - view Register executed in 50.8967ms.
+2026-07-24 00:24:47 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo) in 62.232ms
+2026-07-24 00:24:47 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 00:24:47 [INF] Request finished HTTP/2 GET https://localhost:7101/Account/Register - 200 null text/html; charset=utf-8 78.2452ms
+2026-07-24 00:24:47 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 00:24:47 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 00:24:47 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 2.1906ms
+2026-07-24 00:24:47 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 28.9827ms
+2026-07-24 00:24:50 [INF] Request starting HTTP/2 POST https://localhost:7101/Account/Register - multipart/form-data; boundary=----WebKitFormBoundarySb5qdges4Y6aKkWk 844
+2026-07-24 00:24:50 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 00:24:50 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(MVCAuthenticationDemo.ViewModels.RegisterViewModel) on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 00:24:56 [WRN] Registration validation failed.
+2026-07-24 00:24:59 [INF] Executing ViewResult, running view Register.
+2026-07-24 00:24:59 [INF] Executed ViewResult - view Register executed in 5.931ms.
+2026-07-24 00:24:59 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo) in 8328.7885ms
+2026-07-24 00:24:59 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 00:24:59 [INF] Request finished HTTP/2 POST https://localhost:7101/Account/Register - 200 null text/html; charset=utf-8 8375.8662ms
+2026-07-24 00:24:59 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 00:24:59 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 00:24:59 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 2.7199ms
+2026-07-24 00:24:59 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 27.3354ms
+2026-07-24 00:29:54 [INF] Application Starting...
+2026-07-24 00:29:56 [INF] User profile is available. Using 'C:\Users\seeni\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-24 00:29:56 [INF] Now listening on: https://localhost:7101
+2026-07-24 00:29:56 [INF] Now listening on: http://localhost:5273
+2026-07-24 00:29:56 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-24 00:29:56 [INF] Hosting environment: Development
+2026-07-24 00:29:56 [INF] Content root path: C:\Users\seeni\source\repos\MVCAuthenticationDemo\MVCAuthenticationDemo
+2026-07-24 00:29:57 [INF] Request starting HTTP/2 GET https://localhost:7101/ - null null
+2026-07-24 00:29:57 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 00:29:57 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 00:29:58 [INF] Login page opened.
+2026-07-24 00:29:58 [INF] Executing ViewResult, running view Login.
+2026-07-24 00:29:58 [INF] Executed ViewResult - view Login executed in 349.4057ms.
+2026-07-24 00:29:58 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo) in 748.4272ms
+2026-07-24 00:29:58 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 00:29:58 [INF] Request finished HTTP/2 GET https://localhost:7101/ - 200 null text/html; charset=utf-8 1215.07ms
+2026-07-24 00:29:58 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 00:29:58 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 00:29:58 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 7.6871ms
+2026-07-24 00:29:58 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 152.2397ms
+2026-07-24 00:30:05 [INF] Request starting HTTP/2 GET https://localhost:7101/Account/Register - null null
+2026-07-24 00:30:05 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 00:30:05 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 00:30:05 [INF] Register page opened.
+2026-07-24 00:30:05 [INF] Executing ViewResult, running view Register.
+2026-07-24 00:30:05 [INF] Executed ViewResult - view Register executed in 48.2916ms.
+2026-07-24 00:30:05 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo) in 60.0501ms
+2026-07-24 00:30:05 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 00:30:05 [INF] Request finished HTTP/2 GET https://localhost:7101/Account/Register - 200 null text/html; charset=utf-8 77.8822ms
+2026-07-24 00:30:05 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 00:30:05 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 00:30:05 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 2.7849ms
+2026-07-24 00:30:05 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 23.4162ms
+2026-07-24 00:31:14 [INF] Application Starting...
+2026-07-24 00:31:15 [INF] User profile is available. Using 'C:\Users\seeni\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-24 00:31:16 [INF] Now listening on: https://localhost:7101
+2026-07-24 00:31:16 [INF] Now listening on: http://localhost:5273
+2026-07-24 00:31:16 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-24 00:31:16 [INF] Hosting environment: Development
+2026-07-24 00:31:16 [INF] Content root path: C:\Users\seeni\source\repos\MVCAuthenticationDemo\MVCAuthenticationDemo
+2026-07-24 00:31:17 [INF] Request starting HTTP/2 GET https://localhost:7101/ - null null
+2026-07-24 00:31:17 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 00:31:17 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 00:31:17 [INF] Login page opened.
+2026-07-24 00:31:17 [INF] Executing ViewResult, running view Login.
+2026-07-24 00:31:18 [INF] Executed ViewResult - view Login executed in 298.3013ms.
+2026-07-24 00:31:18 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo) in 571.4147ms
+2026-07-24 00:31:18 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 00:31:18 [INF] Request finished HTTP/2 GET https://localhost:7101/ - 200 null text/html; charset=utf-8 960.5596ms
+2026-07-24 00:31:18 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 00:31:18 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 00:31:18 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 9.3547ms
+2026-07-24 00:31:18 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 84.216ms
+2026-07-24 00:31:35 [INF] Request starting HTTP/2 GET https://localhost:7101/Account/Register - null null
+2026-07-24 00:31:35 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 00:31:35 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 00:31:35 [INF] Register page opened.
+2026-07-24 00:31:35 [INF] Executing ViewResult, running view Register.
+2026-07-24 00:31:35 [INF] Executed ViewResult - view Register executed in 45.417ms.
+2026-07-24 00:31:35 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo) in 65.3065ms
+2026-07-24 00:31:35 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 00:31:35 [INF] Request finished HTTP/2 GET https://localhost:7101/Account/Register - 200 null text/html; charset=utf-8 87.282ms
+2026-07-24 00:31:35 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 00:31:35 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 00:31:35 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 2.9903ms
+2026-07-24 00:31:36 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 55.5857ms
+2026-07-24 00:31:37 [INF] Request starting HTTP/2 GET https://localhost:7101/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-07-24 00:31:37 [INF] Request finished HTTP/2 GET https://localhost:7101/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 24.3125ms
+2026-07-24 00:31:37 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7101/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-07-24 00:31:37 [INF] Request starting HTTP/2 GET https://localhost:7101/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - null null
+2026-07-24 00:31:37 [INF] Request starting HTTP/2 GET https://localhost:7101/lib/bootstrap/dist/css/bootstrap.min.css.map - null null
+2026-07-24 00:31:37 [INF] Sending file. Request path: '/lib/bootstrap/dist/css/bootstrap.min.css.map'. Physical path: 'C:\Users\seeni\source\repos\MVCAuthenticationDemo\MVCAuthenticationDemo\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map'
+2026-07-24 00:31:37 [INF] Sending file. Request path: '/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map'. Physical path: 'C:\Users\seeni\source\repos\MVCAuthenticationDemo\MVCAuthenticationDemo\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map'
+2026-07-24 00:31:37 [INF] Request finished HTTP/2 GET https://localhost:7101/lib/bootstrap/dist/css/bootstrap.min.css.map - 200 449111 text/plain 169.9598ms
+2026-07-24 00:31:37 [INF] Request finished HTTP/2 GET https://localhost:7101/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map - 200 327261 text/plain 176.9593ms
+2026-07-24 00:44:52 [INF] Application Starting...
+2026-07-24 00:44:54 [INF] User profile is available. Using 'C:\Users\seeni\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-24 00:44:54 [INF] Now listening on: https://localhost:7101
+2026-07-24 00:44:54 [INF] Now listening on: http://localhost:5273
+2026-07-24 00:44:54 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-24 00:44:54 [INF] Hosting environment: Development
+2026-07-24 00:44:54 [INF] Content root path: C:\Users\seeni\source\repos\MVCAuthenticationDemo\MVCAuthenticationDemo
+2026-07-24 00:44:55 [INF] Request starting HTTP/2 GET https://localhost:7101/ - null null
+2026-07-24 00:44:55 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 00:44:55 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 00:44:56 [INF] Login page opened.
+2026-07-24 00:44:56 [INF] Executing ViewResult, running view Login.
+2026-07-24 00:44:56 [INF] Executed ViewResult - view Login executed in 269.3436ms.
+2026-07-24 00:44:56 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo) in 586.8439ms
+2026-07-24 00:44:56 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 00:44:56 [INF] Request finished HTTP/2 GET https://localhost:7101/ - 200 null text/html; charset=utf-8 953.0807ms
+2026-07-24 00:44:56 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 00:44:56 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 00:44:56 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 15.7649ms
+2026-07-24 00:44:56 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 120.6066ms
+2026-07-24 00:45:05 [INF] Request starting HTTP/2 GET https://localhost:7101/Account/Register - null null
+2026-07-24 00:45:05 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 00:45:05 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 00:45:05 [INF] Register page opened.
+2026-07-24 00:45:05 [INF] Executing ViewResult, running view Register.
+2026-07-24 00:45:05 [INF] Executed ViewResult - view Register executed in 69.3362ms.
+2026-07-24 00:45:05 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo) in 85.9715ms
+2026-07-24 00:45:05 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 00:45:05 [INF] Request finished HTTP/2 GET https://localhost:7101/Account/Register - 200 null text/html; charset=utf-8 121.3847ms
+2026-07-24 00:45:05 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 00:45:05 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 00:45:05 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 3.017ms
+2026-07-24 00:45:05 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 34.8241ms
+2026-07-24 00:52:53 [INF] Application Starting...
+2026-07-24 00:52:55 [INF] User profile is available. Using 'C:\Users\seeni\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-24 00:52:55 [INF] Now listening on: https://localhost:7101
+2026-07-24 00:52:55 [INF] Now listening on: http://localhost:5273
+2026-07-24 00:52:55 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-24 00:52:55 [INF] Hosting environment: Development
+2026-07-24 00:52:55 [INF] Content root path: C:\Users\seeni\source\repos\MVCAuthenticationDemo\MVCAuthenticationDemo
+2026-07-24 00:52:56 [INF] Request starting HTTP/2 GET https://localhost:7101/ - null null
+2026-07-24 00:52:56 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 00:52:56 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 00:52:56 [INF] Login page opened.
+2026-07-24 00:52:56 [INF] Executing ViewResult, running view Login.
+2026-07-24 00:52:57 [INF] Executed ViewResult - view Login executed in 230.1746ms.
+2026-07-24 00:52:57 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo) in 640.9719ms
+2026-07-24 00:52:57 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 00:52:57 [INF] Request finished HTTP/2 GET https://localhost:7101/ - 200 null text/html; charset=utf-8 1038.3793ms
+2026-07-24 00:52:57 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 00:52:57 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 00:52:57 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 7.1662ms
+2026-07-24 00:52:57 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 51.8246ms
+2026-07-24 00:52:59 [INF] Request starting HTTP/2 GET https://localhost:7101/Account/Register - null null
+2026-07-24 00:52:59 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 00:52:59 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 00:52:59 [INF] Register page opened.
+2026-07-24 00:52:59 [INF] Executing ViewResult, running view Register.
+2026-07-24 00:52:59 [INF] Executed ViewResult - view Register executed in 37.5336ms.
+2026-07-24 00:52:59 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo) in 47.1033ms
+2026-07-24 00:52:59 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 00:52:59 [INF] Request finished HTTP/2 GET https://localhost:7101/Account/Register - 200 null text/html; charset=utf-8 61.6488ms
+2026-07-24 00:52:59 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 00:52:59 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 00:52:59 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 1.9656ms
+2026-07-24 00:52:59 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 27.4923ms
+2026-07-24 00:59:00 [INF] Application Starting...
+2026-07-24 00:59:01 [INF] User profile is available. Using 'C:\Users\seeni\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-24 00:59:02 [INF] Now listening on: https://localhost:7101
+2026-07-24 00:59:02 [INF] Now listening on: http://localhost:5273
+2026-07-24 00:59:02 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-24 00:59:02 [INF] Hosting environment: Development
+2026-07-24 00:59:02 [INF] Content root path: C:\Users\seeni\source\repos\MVCAuthenticationDemo\MVCAuthenticationDemo
+2026-07-24 00:59:02 [INF] Request starting HTTP/2 GET https://localhost:7101/ - null null
+2026-07-24 00:59:02 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 00:59:02 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 00:59:03 [INF] Login page opened.
+2026-07-24 00:59:03 [INF] Executing ViewResult, running view Login.
+2026-07-24 00:59:03 [INF] Executed ViewResult - view Login executed in 239.5057ms.
+2026-07-24 00:59:03 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo) in 633.8957ms
+2026-07-24 00:59:03 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 00:59:03 [INF] Request finished HTTP/2 GET https://localhost:7101/ - 200 null text/html; charset=utf-8 928.4957ms
+2026-07-24 00:59:03 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 00:59:03 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 00:59:03 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 12.2642ms
+2026-07-24 00:59:03 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 82.0199ms
+2026-07-24 00:59:06 [INF] Request starting HTTP/2 GET https://localhost:7101/Account/Register - null null
+2026-07-24 00:59:06 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 00:59:06 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 00:59:06 [INF] Register page opened.
+2026-07-24 00:59:06 [INF] Executing ViewResult, running view Register.
+2026-07-24 00:59:06 [INF] Executed ViewResult - view Register executed in 55.5282ms.
+2026-07-24 00:59:06 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo) in 73.2339ms
+2026-07-24 00:59:06 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 00:59:06 [INF] Request finished HTTP/2 GET https://localhost:7101/Account/Register - 200 null text/html; charset=utf-8 96.5849ms
+2026-07-24 00:59:06 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 00:59:06 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 00:59:06 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 2.2745ms
+2026-07-24 00:59:06 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 43.283ms
+2026-07-24 01:04:08 [INF] Application Starting...
+2026-07-24 01:04:10 [INF] User profile is available. Using 'C:\Users\seeni\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-24 01:04:10 [INF] Now listening on: https://localhost:7101
+2026-07-24 01:04:10 [INF] Now listening on: http://localhost:5273
+2026-07-24 01:04:10 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-24 01:04:10 [INF] Hosting environment: Development
+2026-07-24 01:04:10 [INF] Content root path: C:\Users\seeni\source\repos\MVCAuthenticationDemo\MVCAuthenticationDemo
+2026-07-24 01:04:11 [INF] Request starting HTTP/2 GET https://localhost:7101/ - null null
+2026-07-24 01:04:11 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 01:04:11 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:04:12 [INF] Login page opened.
+2026-07-24 01:04:12 [INF] Executing ViewResult, running view Login.
+2026-07-24 01:04:12 [INF] Executed ViewResult - view Login executed in 266.2069ms.
+2026-07-24 01:04:12 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo) in 611.2804ms
+2026-07-24 01:04:12 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 01:04:12 [INF] Request finished HTTP/2 GET https://localhost:7101/ - 200 null text/html; charset=utf-8 1051.1247ms
+2026-07-24 01:04:12 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 01:04:12 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 01:04:12 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 6.3976ms
+2026-07-24 01:04:12 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 56.5198ms
+2026-07-24 01:04:14 [INF] Request starting HTTP/2 GET https://localhost:7101/Account/Register - null null
+2026-07-24 01:04:14 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:04:14 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:04:14 [INF] Register page opened.
+2026-07-24 01:04:14 [INF] Executing ViewResult, running view Register.
+2026-07-24 01:04:14 [INF] Executed ViewResult - view Register executed in 42.5759ms.
+2026-07-24 01:04:14 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo) in 55.8723ms
+2026-07-24 01:04:14 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:04:14 [INF] Request finished HTTP/2 GET https://localhost:7101/Account/Register - 200 null text/html; charset=utf-8 82.1869ms
+2026-07-24 01:04:14 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 01:04:14 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 01:04:14 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 2.7785ms
+2026-07-24 01:04:14 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 28.61ms
+2026-07-24 01:08:43 [INF] Application Starting...
+2026-07-24 01:08:44 [INF] User profile is available. Using 'C:\Users\seeni\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-24 01:08:45 [INF] Now listening on: https://localhost:7101
+2026-07-24 01:08:45 [INF] Now listening on: http://localhost:5273
+2026-07-24 01:08:45 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-24 01:08:45 [INF] Hosting environment: Development
+2026-07-24 01:08:45 [INF] Content root path: C:\Users\seeni\source\repos\MVCAuthenticationDemo\MVCAuthenticationDemo
+2026-07-24 01:08:46 [INF] Request starting HTTP/2 GET https://localhost:7101/ - null null
+2026-07-24 01:08:46 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 01:08:46 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:08:46 [INF] Login page opened.
+2026-07-24 01:08:46 [INF] Executing ViewResult, running view Login.
+2026-07-24 01:08:47 [INF] Executed ViewResult - view Login executed in 306.5556ms.
+2026-07-24 01:08:47 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo) in 726.6172ms
+2026-07-24 01:08:47 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 01:08:47 [INF] Request finished HTTP/2 GET https://localhost:7101/ - 200 null text/html; charset=utf-8 1117.0676ms
+2026-07-24 01:08:47 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 01:08:47 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 01:08:47 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 10.7131ms
+2026-07-24 01:08:47 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 81.1885ms
+2026-07-24 01:08:51 [INF] Request starting HTTP/2 GET https://localhost:7101/Account/Register - null null
+2026-07-24 01:08:51 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:08:51 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:08:51 [INF] Register page opened.
+2026-07-24 01:08:51 [INF] Executing ViewResult, running view Register.
+2026-07-24 01:08:51 [INF] Executed ViewResult - view Register executed in 62.4331ms.
+2026-07-24 01:08:51 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo) in 96.8001ms
+2026-07-24 01:08:51 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:08:51 [INF] Request finished HTTP/2 GET https://localhost:7101/Account/Register - 200 null text/html; charset=utf-8 118.78ms
+2026-07-24 01:08:51 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 01:08:51 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 01:08:51 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 2.8082ms
+2026-07-24 01:08:51 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 58.28ms
+2026-07-24 01:11:52 [INF] Application Starting...
+2026-07-24 01:11:53 [INF] User profile is available. Using 'C:\Users\seeni\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-24 01:11:53 [INF] Now listening on: https://localhost:7101
+2026-07-24 01:11:53 [INF] Now listening on: http://localhost:5273
+2026-07-24 01:11:53 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-24 01:11:53 [INF] Hosting environment: Development
+2026-07-24 01:11:53 [INF] Content root path: C:\Users\seeni\source\repos\MVCAuthenticationDemo\MVCAuthenticationDemo
+2026-07-24 01:11:55 [INF] Request starting HTTP/2 GET https://localhost:7101/ - null null
+2026-07-24 01:11:55 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 01:11:55 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:11:55 [INF] Login page opened.
+2026-07-24 01:11:55 [INF] Executing ViewResult, running view Login.
+2026-07-24 01:11:56 [INF] Executed ViewResult - view Login executed in 280.593ms.
+2026-07-24 01:11:56 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo) in 546.7127ms
+2026-07-24 01:11:56 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 01:11:56 [INF] Request finished HTTP/2 GET https://localhost:7101/ - 200 null text/html; charset=utf-8 787.6661ms
+2026-07-24 01:11:56 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 01:11:56 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 01:11:56 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 6.7913ms
+2026-07-24 01:11:56 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 61.8082ms
+2026-07-24 01:11:59 [INF] Request starting HTTP/2 GET https://localhost:7101/Account/Register - null null
+2026-07-24 01:11:59 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:11:59 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:11:59 [INF] Register page opened.
+2026-07-24 01:11:59 [INF] Executing ViewResult, running view Register.
+2026-07-24 01:11:59 [INF] Executed ViewResult - view Register executed in 47.2472ms.
+2026-07-24 01:11:59 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo) in 58.5929ms
+2026-07-24 01:11:59 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:11:59 [INF] Request finished HTTP/2 GET https://localhost:7101/Account/Register - 200 null text/html; charset=utf-8 78.959ms
+2026-07-24 01:11:59 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 01:11:59 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 01:11:59 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 1.9478ms
+2026-07-24 01:11:59 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 43.9945ms
+2026-07-24 01:18:35 [INF] Application Starting...
+2026-07-24 01:18:36 [INF] User profile is available. Using 'C:\Users\seeni\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-24 01:18:36 [INF] Now listening on: https://localhost:7101
+2026-07-24 01:18:36 [INF] Now listening on: http://localhost:5273
+2026-07-24 01:18:37 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-24 01:18:37 [INF] Hosting environment: Development
+2026-07-24 01:18:37 [INF] Content root path: C:\Users\seeni\source\repos\MVCAuthenticationDemo\MVCAuthenticationDemo
+2026-07-24 01:18:37 [INF] Request starting HTTP/2 GET https://localhost:7101/ - null null
+2026-07-24 01:18:38 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 01:18:38 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:18:38 [INF] Login page opened.
+2026-07-24 01:18:38 [INF] Executing ViewResult, running view Login.
+2026-07-24 01:18:39 [INF] Executed ViewResult - view Login executed in 329.402ms.
+2026-07-24 01:18:39 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo) in 747.3781ms
+2026-07-24 01:18:39 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 01:18:39 [INF] Request finished HTTP/2 GET https://localhost:7101/ - 200 null text/html; charset=utf-8 1148.2266ms
+2026-07-24 01:18:39 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 01:18:39 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 01:18:39 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 7.5336ms
+2026-07-24 01:18:39 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 62.9314ms
+2026-07-24 01:18:40 [INF] Request starting HTTP/2 GET https://localhost:7101/Account/Register - null null
+2026-07-24 01:18:40 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:18:40 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:18:40 [INF] Register page opened.
+2026-07-24 01:18:40 [INF] Executing ViewResult, running view Register.
+2026-07-24 01:18:40 [INF] Executed ViewResult - view Register executed in 45.0384ms.
+2026-07-24 01:18:40 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo) in 63.2981ms
+2026-07-24 01:18:40 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:18:40 [INF] Request finished HTTP/2 GET https://localhost:7101/Account/Register - 200 null text/html; charset=utf-8 82.8739ms
+2026-07-24 01:18:40 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 01:18:40 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 01:18:40 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 2.8305ms
+2026-07-24 01:18:40 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 42.1295ms
+2026-07-24 01:28:08 [INF] Application Starting...
+2026-07-24 01:28:09 [INF] User profile is available. Using 'C:\Users\seeni\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-24 01:28:10 [INF] Now listening on: https://localhost:7101
+2026-07-24 01:28:10 [INF] Now listening on: http://localhost:5273
+2026-07-24 01:28:10 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-24 01:28:10 [INF] Hosting environment: Development
+2026-07-24 01:28:10 [INF] Content root path: C:\Users\seeni\source\repos\MVCAuthenticationDemo\MVCAuthenticationDemo
+2026-07-24 01:28:10 [INF] Request starting HTTP/2 GET https://localhost:7101/ - null null
+2026-07-24 01:28:11 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 01:28:11 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:28:11 [INF] Login page opened.
+2026-07-24 01:28:11 [INF] Executing ViewResult, running view Login.
+2026-07-24 01:28:11 [INF] Executed ViewResult - view Login executed in 270.1559ms.
+2026-07-24 01:28:11 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo) in 530.6494ms
+2026-07-24 01:28:11 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 01:28:11 [INF] Request finished HTTP/2 GET https://localhost:7101/ - 200 null text/html; charset=utf-8 770.1218ms
+2026-07-24 01:28:11 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 01:28:11 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 4.948ms
+2026-07-24 01:28:11 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 01:28:11 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 49.5412ms
+2026-07-24 01:28:14 [INF] Request starting HTTP/2 GET https://localhost:7101/Account/Register - null null
+2026-07-24 01:28:14 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:28:14 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:28:14 [INF] Register page opened.
+2026-07-24 01:28:14 [INF] Executing ViewResult, running view Register.
+2026-07-24 01:28:14 [INF] Executed ViewResult - view Register executed in 30.23ms.
+2026-07-24 01:28:14 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo) in 39.9615ms
+2026-07-24 01:28:14 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:28:14 [INF] Request finished HTTP/2 GET https://localhost:7101/Account/Register - 200 null text/html; charset=utf-8 49.5354ms
+2026-07-24 01:28:14 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 01:28:14 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 01:28:14 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 1.2198ms
+2026-07-24 01:28:14 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 6.9375ms
+2026-07-24 01:28:42 [INF] Request starting HTTP/2 POST https://localhost:7101/Account/Register - multipart/form-data; boundary=----WebKitFormBoundarykjTD2uQPx1E1zdOz 296003
+2026-07-24 01:28:42 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.RegisterTest (MVCAuthenticationDemo)'
+2026-07-24 01:28:42 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult RegisterTest() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:28:42 [INF] Executing ContentResult with HTTP Response ContentType of text/plain; charset=utf-8
+2026-07-24 01:28:42 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.RegisterTest (MVCAuthenticationDemo) in 8.0591ms
+2026-07-24 01:28:42 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.RegisterTest (MVCAuthenticationDemo)'
+2026-07-24 01:28:42 [INF] Request finished HTTP/2 POST https://localhost:7101/Account/Register - 200 12 text/plain; charset=utf-8 21.7787ms
+2026-07-24 01:31:58 [INF] Application Starting...
+2026-07-24 01:31:59 [INF] User profile is available. Using 'C:\Users\seeni\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-24 01:31:59 [INF] Now listening on: https://localhost:7101
+2026-07-24 01:31:59 [INF] Now listening on: http://localhost:5273
+2026-07-24 01:31:59 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-24 01:31:59 [INF] Hosting environment: Development
+2026-07-24 01:31:59 [INF] Content root path: C:\Users\seeni\source\repos\MVCAuthenticationDemo\MVCAuthenticationDemo
+2026-07-24 01:31:59 [INF] Request starting HTTP/2 GET https://localhost:7101/ - null null
+2026-07-24 01:31:59 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 01:31:59 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:32:00 [INF] Login page opened.
+2026-07-24 01:32:00 [INF] Executing ViewResult, running view Login.
+2026-07-24 01:32:00 [INF] Executed ViewResult - view Login executed in 156.675ms.
+2026-07-24 01:32:00 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo) in 329.8831ms
+2026-07-24 01:32:00 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 01:32:00 [INF] Request finished HTTP/2 GET https://localhost:7101/ - 200 null text/html; charset=utf-8 481.8926ms
+2026-07-24 01:32:00 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 01:32:00 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 01:32:00 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 5.1092ms
+2026-07-24 01:32:00 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 36.9791ms
+2026-07-24 01:32:02 [INF] Request starting HTTP/2 GET https://localhost:7101/Account/Register - null null
+2026-07-24 01:32:02 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:32:02 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:32:02 [INF] Register page opened.
+2026-07-24 01:32:02 [INF] Executing ViewResult, running view Register.
+2026-07-24 01:32:02 [INF] Executed ViewResult - view Register executed in 42.4892ms.
+2026-07-24 01:32:02 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo) in 57.7139ms
+2026-07-24 01:32:02 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:32:02 [INF] Request finished HTTP/2 GET https://localhost:7101/Account/Register - 200 null text/html; charset=utf-8 69.3775ms
+2026-07-24 01:32:02 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 01:32:02 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 01:32:02 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 1.3474ms
+2026-07-24 01:32:02 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 30.7386ms
+2026-07-24 01:32:14 [INF] Request starting HTTP/2 POST https://localhost:7101/Account/Register - multipart/form-data; boundary=----WebKitFormBoundarypZ6iBzz2VB7Ug1Bt 737
+2026-07-24 01:32:14 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:32:14 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(MVCAuthenticationDemo.ViewModels.RegisterViewModel) on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:32:14 [INF] Executing ContentResult with HTTP Response ContentType of text/plain; charset=utf-8
+2026-07-24 01:32:14 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo) in 48.8451ms
+2026-07-24 01:32:14 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:32:14 [INF] Request finished HTTP/2 POST https://localhost:7101/Account/Register - 200 7 text/plain; charset=utf-8 79.5581ms
+2026-07-24 01:37:36 [INF] Application Starting...
+2026-07-24 01:37:36 [INF] User profile is available. Using 'C:\Users\seeni\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-24 01:37:37 [INF] Now listening on: https://localhost:7101
+2026-07-24 01:37:37 [INF] Now listening on: http://localhost:5273
+2026-07-24 01:37:37 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-24 01:37:37 [INF] Hosting environment: Development
+2026-07-24 01:37:37 [INF] Content root path: C:\Users\seeni\source\repos\MVCAuthenticationDemo\MVCAuthenticationDemo
+2026-07-24 01:37:37 [INF] Request starting HTTP/2 GET https://localhost:7101/ - null null
+2026-07-24 01:37:37 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 01:37:37 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:37:37 [INF] Login page opened.
+2026-07-24 01:37:37 [INF] Executing ViewResult, running view Login.
+2026-07-24 01:37:37 [INF] Executed ViewResult - view Login executed in 148.3978ms.
+2026-07-24 01:37:37 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo) in 275.1836ms
+2026-07-24 01:37:37 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 01:37:37 [INF] Request finished HTTP/2 GET https://localhost:7101/ - 200 null text/html; charset=utf-8 441.6973ms
+2026-07-24 01:37:37 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 01:37:37 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 01:37:37 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 4.2505ms
+2026-07-24 01:37:37 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 30.5794ms
+2026-07-24 01:37:39 [INF] Request starting HTTP/2 GET https://localhost:7101/Account/Register - null null
+2026-07-24 01:37:39 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:37:39 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:37:39 [INF] Register page opened.
+2026-07-24 01:37:39 [INF] Executing ViewResult, running view Register.
+2026-07-24 01:37:39 [INF] Executed ViewResult - view Register executed in 44.0031ms.
+2026-07-24 01:37:39 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo) in 58.9743ms
+2026-07-24 01:37:39 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:37:39 [INF] Request finished HTTP/2 GET https://localhost:7101/Account/Register - 200 null text/html; charset=utf-8 71.3332ms
+2026-07-24 01:37:39 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 01:37:39 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 01:37:39 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 2.7113ms
+2026-07-24 01:37:39 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 22.511ms
+2026-07-24 01:37:57 [INF] Request starting HTTP/2 POST https://localhost:7101/Account/Register - multipart/form-data; boundary=----WebKitFormBoundary3vEqL4SAh0RiIGdF 220274
+2026-07-24 01:37:57 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:37:57 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(MVCAuthenticationDemo.ViewModels.RegisterViewModel) on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:37:57 [INF] Executing ContentResult with HTTP Response ContentType of text/plain; charset=utf-8
+2026-07-24 01:37:57 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo) in 77.8529ms
+2026-07-24 01:37:57 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:37:57 [INF] Request finished HTTP/2 POST https://localhost:7101/Account/Register - 200 14 text/plain; charset=utf-8 111.6484ms
+2026-07-24 01:40:10 [INF] Application Starting...
+2026-07-24 01:40:11 [INF] User profile is available. Using 'C:\Users\seeni\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-24 01:40:11 [INF] Now listening on: https://localhost:7101
+2026-07-24 01:40:11 [INF] Now listening on: http://localhost:5273
+2026-07-24 01:40:11 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-24 01:40:11 [INF] Hosting environment: Development
+2026-07-24 01:40:11 [INF] Content root path: C:\Users\seeni\source\repos\MVCAuthenticationDemo\MVCAuthenticationDemo
+2026-07-24 01:40:11 [INF] Request starting HTTP/2 GET https://localhost:7101/ - null null
+2026-07-24 01:40:11 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 01:40:11 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:40:11 [INF] Login page opened.
+2026-07-24 01:40:11 [INF] Executing ViewResult, running view Login.
+2026-07-24 01:40:12 [INF] Executed ViewResult - view Login executed in 111.9155ms.
+2026-07-24 01:40:12 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo) in 248.9261ms
+2026-07-24 01:40:12 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 01:40:12 [INF] Request finished HTTP/2 GET https://localhost:7101/ - 200 null text/html; charset=utf-8 407.2323ms
+2026-07-24 01:40:12 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 01:40:12 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 8.9554ms
+2026-07-24 01:40:12 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 01:40:12 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 37.4838ms
+2026-07-24 01:40:13 [INF] Request starting HTTP/2 GET https://localhost:7101/Account/Register - null null
+2026-07-24 01:40:14 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:40:14 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:40:14 [INF] Register page opened.
+2026-07-24 01:40:14 [INF] Executing ViewResult, running view Register.
+2026-07-24 01:40:14 [INF] Executed ViewResult - view Register executed in 42.8136ms.
+2026-07-24 01:40:14 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo) in 55.5858ms
+2026-07-24 01:40:14 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:40:14 [INF] Request finished HTTP/2 GET https://localhost:7101/Account/Register - 200 null text/html; charset=utf-8 69.1051ms
+2026-07-24 01:40:14 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 01:40:14 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 01:40:14 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 1.2774ms
+2026-07-24 01:40:14 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 22.4511ms
+2026-07-24 01:40:30 [INF] Request starting HTTP/2 POST https://localhost:7101/Account/Register - multipart/form-data; boundary=----WebKitFormBoundaryeTsWDAaPJOFhbLsw 220274
+2026-07-24 01:40:30 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:40:30 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(MVCAuthenticationDemo.ViewModels.RegisterViewModel) on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:40:32 [INF] Executed DbCommand (150ms) [Parameters=[@__registerViewModel_Email_0='?' (Size = 100)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Email], [u].[Name], [u].[PasswordHash], [u].[ProfileImage], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Email] = @__registerViewModel_Email_0
+2026-07-24 01:40:33 [INF] Executed DbCommand (44ms) [Parameters=[@p0='?' (Size = 100), @p1='?' (Size = 100), @p2='?' (Size = 4000), @p3='?' (Size = 4000), @p4='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Users] ([Email], [Name], [PasswordHash], [ProfileImage], [Role])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3, @p4);
+2026-07-24 01:40:33 [INF] New user saved into database. Email : abcd@gmail.com
+2026-07-24 01:40:33 [INF] Executing ContentResult with HTTP Response ContentType of text/plain; charset=utf-8
+2026-07-24 01:40:33 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo) in 2872.3325ms
+2026-07-24 01:40:33 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:40:33 [INF] Request finished HTTP/2 POST https://localhost:7101/Account/Register - 200 21 text/plain; charset=utf-8 2903.5718ms
+2026-07-24 01:46:17 [INF] Application Starting...
+2026-07-24 01:46:17 [INF] User profile is available. Using 'C:\Users\seeni\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-24 01:46:17 [INF] Now listening on: https://localhost:7101
+2026-07-24 01:46:17 [INF] Now listening on: http://localhost:5273
+2026-07-24 01:46:17 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-24 01:46:17 [INF] Hosting environment: Development
+2026-07-24 01:46:17 [INF] Content root path: C:\Users\seeni\source\repos\MVCAuthenticationDemo\MVCAuthenticationDemo
+2026-07-24 01:46:18 [INF] Request starting HTTP/2 GET https://localhost:7101/ - null null
+2026-07-24 01:46:18 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 01:46:18 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:46:18 [INF] Login page opened.
+2026-07-24 01:46:18 [INF] Executing ViewResult, running view Login.
+2026-07-24 01:46:18 [INF] Executed ViewResult - view Login executed in 171.1688ms.
+2026-07-24 01:46:18 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo) in 346.8628ms
+2026-07-24 01:46:18 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 01:46:18 [INF] Request finished HTTP/2 GET https://localhost:7101/ - 200 null text/html; charset=utf-8 483.4801ms
+2026-07-24 01:46:18 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 01:46:18 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 01:46:18 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 4.969ms
+2026-07-24 01:46:18 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 34.9417ms
+2026-07-24 01:46:29 [INF] Request starting HTTP/2 POST https://localhost:7101/ - application/x-www-form-urlencoded 221
+2026-07-24 01:46:29 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 01:46:29 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(MVCAuthenticationDemo.ViewModels.LoginViewModel) on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:46:30 [INF] Executed DbCommand (92ms) [Parameters=[@__loginViewModel_Email_0='?' (Size = 100)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Email], [u].[Name], [u].[PasswordHash], [u].[ProfileImage], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Email] = @__loginViewModel_Email_0
+2026-07-24 01:46:31 [INF] User credentials verified successfully. Email : abcd@gmail.com
+2026-07-24 01:46:31 [INF] AuthenticationScheme: Cookies signed in.
+2026-07-24 01:46:31 [INF] User Logged In Successfully. Email : abcd@gmail.com
+2026-07-24 01:46:31 [INF] Executing RedirectResult, redirecting to /Account/UserProfile.
+2026-07-24 01:46:31 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo) in 1936.5956ms
+2026-07-24 01:46:31 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 01:46:31 [INF] Request finished HTTP/2 POST https://localhost:7101/ - 302 null null 1966.7868ms
+2026-07-24 01:46:31 [INF] Request starting HTTP/2 GET https://localhost:7101/Account/UserProfile - null null
+2026-07-24 01:46:31 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.UserProfile (MVCAuthenticationDemo)'
+2026-07-24 01:46:31 [INF] Route matched with {action = "UserProfile", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult UserProfile() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:46:31 [INF] Executing ViewResult, running view UserProfile.
+2026-07-24 01:46:31 [INF] Executed ViewResult - view UserProfile executed in 11.4617ms.
+2026-07-24 01:46:31 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.UserProfile (MVCAuthenticationDemo) in 17.44ms
+2026-07-24 01:46:31 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.UserProfile (MVCAuthenticationDemo)'
+2026-07-24 01:46:31 [INF] Request finished HTTP/2 GET https://localhost:7101/Account/UserProfile - 200 null text/html; charset=utf-8 30.3273ms
+2026-07-24 01:46:31 [INF] Request starting HTTP/2 GET https://localhost:7101/images/default-avatar.jpg - null null
+2026-07-24 01:46:31 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 01:46:31 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 01:46:31 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 1.0273ms
+2026-07-24 01:46:31 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 17.9532ms
+2026-07-24 01:46:31 [INF] Sending file. Request path: '/images/default-avatar.jpg'. Physical path: 'C:\Users\seeni\source\repos\MVCAuthenticationDemo\MVCAuthenticationDemo\wwwroot\images\default-avatar.jpg'
+2026-07-24 01:46:31 [INF] Request finished HTTP/2 GET https://localhost:7101/images/default-avatar.jpg - 200 71544 image/jpeg 45.6081ms
+2026-07-24 01:46:47 [INF] Request starting HTTP/2 GET https://localhost:7101/Account/Logout - null null
+2026-07-24 01:46:47 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Logout (MVCAuthenticationDemo)'
+2026-07-24 01:46:47 [INF] Route matched with {action = "Logout", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Logout() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:46:47 [INF] User Logged Out. Email : abcd@gmail.com
+2026-07-24 01:46:47 [INF] AuthenticationScheme: Cookies signed out.
+2026-07-24 01:46:47 [INF] Executing RedirectResult, redirecting to /.
+2026-07-24 01:46:47 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Logout (MVCAuthenticationDemo) in 11.4769ms
+2026-07-24 01:46:47 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Logout (MVCAuthenticationDemo)'
+2026-07-24 01:46:47 [INF] Request finished HTTP/2 GET https://localhost:7101/Account/Logout - 302 null null 20.4215ms
+2026-07-24 01:46:47 [INF] Request starting HTTP/2 GET https://localhost:7101/ - null null
+2026-07-24 01:46:47 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 01:46:47 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:46:47 [INF] Login page opened.
+2026-07-24 01:46:47 [INF] Executing ViewResult, running view Login.
+2026-07-24 01:46:47 [INF] Executed ViewResult - view Login executed in 3.805ms.
+2026-07-24 01:46:47 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo) in 4.9468ms
+2026-07-24 01:46:47 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 01:46:47 [INF] Request finished HTTP/2 GET https://localhost:7101/ - 200 null text/html; charset=utf-8 6.9854ms
+2026-07-24 01:46:47 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 01:46:47 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 01:46:47 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 0.6317ms
+2026-07-24 01:46:47 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 11.8179ms
+2026-07-24 01:46:50 [INF] Request starting HTTP/2 GET https://localhost:7101/Account/Register - null null
+2026-07-24 01:46:50 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:46:50 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:46:50 [INF] Register page opened.
+2026-07-24 01:46:50 [INF] Executing ViewResult, running view Register.
+2026-07-24 01:46:50 [INF] Executed ViewResult - view Register executed in 25.6058ms.
+2026-07-24 01:46:50 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo) in 26.9904ms
+2026-07-24 01:46:50 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:46:50 [INF] Request finished HTTP/2 GET https://localhost:7101/Account/Register - 200 null text/html; charset=utf-8 32.9149ms
+2026-07-24 01:46:50 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 01:46:50 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 01:46:50 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 0.2587ms
+2026-07-24 01:46:50 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 9.314ms
+2026-07-24 01:47:14 [INF] Request starting HTTP/2 POST https://localhost:7101/Account/Register - multipart/form-data; boundary=----WebKitFormBoundary98g4Cr9by461i0AA 226246
+2026-07-24 01:47:14 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:47:14 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(MVCAuthenticationDemo.ViewModels.RegisterViewModel) on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:47:14 [INF] Executed DbCommand (3ms) [Parameters=[@__registerViewModel_Email_0='?' (Size = 100)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Email], [u].[Name], [u].[PasswordHash], [u].[ProfileImage], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Email] = @__registerViewModel_Email_0
+2026-07-24 01:47:15 [INF] Executed DbCommand (9ms) [Parameters=[@p0='?' (Size = 100), @p1='?' (Size = 100), @p2='?' (Size = 4000), @p3='?' (Size = 4000), @p4='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Users] ([Email], [Name], [PasswordHash], [ProfileImage], [Role])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3, @p4);
+2026-07-24 01:47:15 [INF] New user saved into database. Email : abcd1@gmail.com
+2026-07-24 01:47:15 [INF] Executing ContentResult with HTTP Response ContentType of text/plain; charset=utf-8
+2026-07-24 01:47:15 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo) in 704.8457ms
+2026-07-24 01:47:15 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:47:15 [INF] Request finished HTTP/2 POST https://localhost:7101/Account/Register - 200 15 text/plain; charset=utf-8 719.2359ms
+2026-07-24 01:48:26 [INF] Application Starting...
+2026-07-24 01:48:27 [INF] User profile is available. Using 'C:\Users\seeni\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-24 01:48:27 [INF] Now listening on: https://localhost:7101
+2026-07-24 01:48:27 [INF] Now listening on: http://localhost:5273
+2026-07-24 01:48:27 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-24 01:48:27 [INF] Hosting environment: Development
+2026-07-24 01:48:27 [INF] Content root path: C:\Users\seeni\source\repos\MVCAuthenticationDemo\MVCAuthenticationDemo
+2026-07-24 01:48:27 [INF] Request starting HTTP/2 GET https://localhost:7101/ - null null
+2026-07-24 01:48:28 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 01:48:28 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:48:28 [INF] Login page opened.
+2026-07-24 01:48:28 [INF] Executing ViewResult, running view Login.
+2026-07-24 01:48:28 [INF] Executed ViewResult - view Login executed in 146.9058ms.
+2026-07-24 01:48:28 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 01:48:28 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 01:48:28 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo) in 351.657ms
+2026-07-24 01:48:28 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 01:48:28 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 5.4719ms
+2026-07-24 01:48:28 [INF] Request finished HTTP/2 GET https://localhost:7101/ - 200 null text/html; charset=utf-8 544.5985ms
+2026-07-24 01:48:28 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 34.1795ms
+2026-07-24 01:48:35 [INF] Request starting HTTP/2 GET https://localhost:7101/Account/Register - null null
+2026-07-24 01:48:35 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:48:35 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:48:35 [INF] Register page opened.
+2026-07-24 01:48:35 [INF] Executing ViewResult, running view Register.
+2026-07-24 01:48:35 [INF] Executed ViewResult - view Register executed in 51.2889ms.
+2026-07-24 01:48:35 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo) in 60.9556ms
+2026-07-24 01:48:35 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:48:35 [INF] Request finished HTTP/2 GET https://localhost:7101/Account/Register - 200 null text/html; charset=utf-8 79.1729ms
+2026-07-24 01:48:35 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 01:48:35 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 01:48:35 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 2.4925ms
+2026-07-24 01:48:36 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 29.6217ms
+2026-07-24 01:48:57 [INF] Request starting HTTP/2 POST https://localhost:7101/Account/Register - multipart/form-data; boundary=----WebKitFormBoundaryfwYnBtv9vBs36BZp 226246
+2026-07-24 01:48:57 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:48:57 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(MVCAuthenticationDemo.ViewModels.RegisterViewModel) on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:48:58 [INF] Executed DbCommand (59ms) [Parameters=[@__registerViewModel_Email_0='?' (Size = 100)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Email], [u].[Name], [u].[PasswordHash], [u].[ProfileImage], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Email] = @__registerViewModel_Email_0
+2026-07-24 01:48:59 [INF] Executed DbCommand (10ms) [Parameters=[@p0='?' (Size = 100), @p1='?' (Size = 100), @p2='?' (Size = 4000), @p3='?' (Size = 4000), @p4='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Users] ([Email], [Name], [PasswordHash], [ProfileImage], [Role])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3, @p4);
+2026-07-24 01:48:59 [INF] New user saved into database. Email : abcd2@gmail.com
+2026-07-24 01:48:59 [INF] Executing RedirectResult, redirecting to /.
+2026-07-24 01:48:59 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo) in 2182.8505ms
+2026-07-24 01:48:59 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:48:59 [INF] Request starting HTTP/2 GET https://localhost:7101/ - null null
+2026-07-24 01:48:59 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 01:48:59 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:48:59 [INF] Request finished HTTP/2 POST https://localhost:7101/Account/Register - 302 null null 2233.6473ms
+2026-07-24 01:48:59 [INF] Login page opened.
+2026-07-24 01:48:59 [INF] Executing ViewResult, running view Login.
+2026-07-24 01:48:59 [INF] Executed ViewResult - view Login executed in 2.3484ms.
+2026-07-24 01:48:59 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo) in 2.8872ms
+2026-07-24 01:48:59 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 01:48:59 [INF] Request finished HTTP/2 GET https://localhost:7101/ - 200 null text/html; charset=utf-8 5.8903ms
+2026-07-24 01:48:59 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 01:48:59 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 01:48:59 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 0.6249ms
+2026-07-24 01:48:59 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 12.9313ms
+2026-07-24 01:51:17 [INF] Application Starting...
+2026-07-24 01:51:17 [INF] User profile is available. Using 'C:\Users\seeni\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-24 01:51:18 [INF] Now listening on: https://localhost:7101
+2026-07-24 01:51:18 [INF] Now listening on: http://localhost:5273
+2026-07-24 01:51:18 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-24 01:51:18 [INF] Hosting environment: Development
+2026-07-24 01:51:18 [INF] Content root path: C:\Users\seeni\source\repos\MVCAuthenticationDemo\MVCAuthenticationDemo
+2026-07-24 01:51:18 [INF] Request starting HTTP/2 GET https://localhost:7101/ - null null
+2026-07-24 01:51:18 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 01:51:18 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:51:18 [INF] Login page opened.
+2026-07-24 01:51:18 [INF] Executing ViewResult, running view Login.
+2026-07-24 01:51:18 [INF] Executed ViewResult - view Login executed in 121.2508ms.
+2026-07-24 01:51:18 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo) in 273.3354ms
+2026-07-24 01:51:18 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 01:51:18 [INF] Request finished HTTP/2 GET https://localhost:7101/ - 200 null text/html; charset=utf-8 490.8319ms
+2026-07-24 01:51:18 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 01:51:18 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 01:51:19 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 5.0912ms
+2026-07-24 01:51:19 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 34.3293ms
+2026-07-24 01:51:24 [INF] Request starting HTTP/2 GET https://localhost:7101/Account/Register - null null
+2026-07-24 01:51:24 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:51:24 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:51:25 [INF] Register page opened.
+2026-07-24 01:51:25 [INF] Executing ViewResult, running view Register.
+2026-07-24 01:51:25 [INF] Executed ViewResult - view Register executed in 37.6334ms.
+2026-07-24 01:51:25 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo) in 49.7279ms
+2026-07-24 01:51:25 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:51:25 [INF] Request finished HTTP/2 GET https://localhost:7101/Account/Register - 200 null text/html; charset=utf-8 64.8751ms
+2026-07-24 01:51:25 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 01:51:25 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 01:51:25 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 1.0936ms
+2026-07-24 01:51:25 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 21.1564ms
+2026-07-24 01:51:40 [INF] Request starting HTTP/2 POST https://localhost:7101/Account/Register - multipart/form-data; boundary=----WebKitFormBoundaryA5ImQK0o5ZZM3yZu 890
+2026-07-24 01:51:40 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:51:40 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(MVCAuthenticationDemo.ViewModels.RegisterViewModel) on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:51:40 [INF] Executing ContentResult with HTTP Response ContentType of text/plain; charset=utf-8
+2026-07-24 01:51:40 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo) in 38.3741ms
+2026-07-24 01:51:40 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:51:40 [INF] Request finished HTTP/2 POST https://localhost:7101/Account/Register - 200 11 text/plain; charset=utf-8 67.732ms
+2026-07-24 01:52:40 [INF] Request starting HTTP/2 GET https://localhost:7101/ - null null
+2026-07-24 01:52:40 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 01:52:40 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:52:40 [INF] Login page opened.
+2026-07-24 01:52:40 [INF] Executing ViewResult, running view Login.
+2026-07-24 01:52:40 [INF] Executed ViewResult - view Login executed in 8.5269ms.
+2026-07-24 01:52:40 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo) in 9.6923ms
+2026-07-24 01:52:40 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 01:52:40 [INF] Request finished HTTP/2 GET https://localhost:7101/ - 200 null text/html; charset=utf-8 13.9331ms
+2026-07-24 01:52:40 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 01:52:40 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 1.2678ms
+2026-07-24 01:52:40 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 01:52:40 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 9.7152ms
+2026-07-24 01:52:42 [INF] Request starting HTTP/2 GET https://localhost:7101/Account/Register - null null
+2026-07-24 01:52:42 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:52:42 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:52:42 [INF] Register page opened.
+2026-07-24 01:52:42 [INF] Executing ViewResult, running view Register.
+2026-07-24 01:52:42 [INF] Executed ViewResult - view Register executed in 3.5978ms.
+2026-07-24 01:52:42 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo) in 4.3148ms
+2026-07-24 01:52:42 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:52:42 [INF] Request finished HTTP/2 GET https://localhost:7101/Account/Register - 200 null text/html; charset=utf-8 7.0159ms
+2026-07-24 01:52:42 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 01:52:42 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 01:52:42 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 0.64ms
+2026-07-24 01:52:42 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 11.5728ms
+2026-07-24 01:53:05 [INF] Request starting HTTP/2 POST https://localhost:7101/Account/Register - multipart/form-data; boundary=----WebKitFormBoundaryGgIDB7oUoppCOREb 226246
+2026-07-24 01:53:05 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:53:05 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(MVCAuthenticationDemo.ViewModels.RegisterViewModel) on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:53:05 [INF] Executing ContentResult with HTTP Response ContentType of text/plain; charset=utf-8
+2026-07-24 01:53:05 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo) in 34.2771ms
+2026-07-24 01:53:05 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:53:05 [INF] Request finished HTTP/2 POST https://localhost:7101/Account/Register - 200 11 text/plain; charset=utf-8 41.0844ms
+2026-07-24 01:54:02 [INF] Application Starting...
+2026-07-24 01:54:02 [INF] User profile is available. Using 'C:\Users\seeni\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-24 01:54:02 [INF] Now listening on: https://localhost:7101
+2026-07-24 01:54:02 [INF] Now listening on: http://localhost:5273
+2026-07-24 01:54:02 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-24 01:54:02 [INF] Hosting environment: Development
+2026-07-24 01:54:02 [INF] Content root path: C:\Users\seeni\source\repos\MVCAuthenticationDemo\MVCAuthenticationDemo
+2026-07-24 01:54:03 [INF] Request starting HTTP/2 GET https://localhost:7101/ - null null
+2026-07-24 01:54:03 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 01:54:03 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:54:03 [INF] Login page opened.
+2026-07-24 01:54:03 [INF] Executing ViewResult, running view Login.
+2026-07-24 01:54:03 [INF] Executed ViewResult - view Login executed in 104.3428ms.
+2026-07-24 01:54:03 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo) in 215.1217ms
+2026-07-24 01:54:03 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 01:54:03 [INF] Request finished HTTP/2 GET https://localhost:7101/ - 200 null text/html; charset=utf-8 336.095ms
+2026-07-24 01:54:03 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 01:54:03 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 4.2608ms
+2026-07-24 01:54:03 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 01:54:03 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 33.1739ms
+2026-07-24 01:54:05 [INF] Request starting HTTP/2 GET https://localhost:7101/Account/Register - null null
+2026-07-24 01:54:05 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:54:05 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:54:05 [INF] Register page opened.
+2026-07-24 01:54:05 [INF] Executing ViewResult, running view Register.
+2026-07-24 01:54:05 [INF] Executed ViewResult - view Register executed in 33.5984ms.
+2026-07-24 01:54:05 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo) in 44.0467ms
+2026-07-24 01:54:05 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:54:05 [INF] Request finished HTTP/2 GET https://localhost:7101/Account/Register - 200 null text/html; charset=utf-8 57.2628ms
+2026-07-24 01:54:05 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 01:54:05 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 01:54:05 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 0.9154ms
+2026-07-24 01:54:05 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 18.8607ms
+2026-07-24 01:54:26 [INF] Request starting HTTP/2 POST https://localhost:7101/Account/Register - multipart/form-data; boundary=----WebKitFormBoundarymKMijwy2dr6RqTOR 220275
+2026-07-24 01:54:26 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:54:26 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(MVCAuthenticationDemo.ViewModels.RegisterViewModel) on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:54:26 [INF] Executing ContentResult with HTTP Response ContentType of text/plain; charset=utf-8
+2026-07-24 01:54:26 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo) in 79.704ms
+2026-07-24 01:54:26 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:54:26 [INF] Request finished HTTP/2 POST https://localhost:7101/Account/Register - 200 11 text/plain; charset=utf-8 112.7134ms
+2026-07-24 01:55:08 [INF] Application Starting...
+2026-07-24 01:55:09 [INF] User profile is available. Using 'C:\Users\seeni\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-24 01:55:09 [INF] Now listening on: https://localhost:7101
+2026-07-24 01:55:09 [INF] Now listening on: http://localhost:5273
+2026-07-24 01:55:09 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-24 01:55:09 [INF] Hosting environment: Development
+2026-07-24 01:55:09 [INF] Content root path: C:\Users\seeni\source\repos\MVCAuthenticationDemo\MVCAuthenticationDemo
+2026-07-24 01:55:10 [INF] Request starting HTTP/2 GET https://localhost:7101/ - null null
+2026-07-24 01:55:10 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 01:55:10 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:55:10 [INF] Login page opened.
+2026-07-24 01:55:10 [INF] Executing ViewResult, running view Login.
+2026-07-24 01:55:10 [INF] Executed ViewResult - view Login executed in 103.5952ms.
+2026-07-24 01:55:10 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo) in 218.727ms
+2026-07-24 01:55:10 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 01:55:10 [INF] Request finished HTTP/2 GET https://localhost:7101/ - 200 null text/html; charset=utf-8 387.0869ms
+2026-07-24 01:55:10 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 01:55:10 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 01:55:10 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 3.3085ms
+2026-07-24 01:55:10 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 25.1925ms
+2026-07-24 01:55:12 [INF] Request starting HTTP/2 GET https://localhost:7101/Account/Register - null null
+2026-07-24 01:55:12 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:55:12 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:55:12 [INF] Register page opened.
+2026-07-24 01:55:12 [INF] Executing ViewResult, running view Register.
+2026-07-24 01:55:12 [INF] Executed ViewResult - view Register executed in 35.4756ms.
+2026-07-24 01:55:12 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo) in 44.3131ms
+2026-07-24 01:55:12 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:55:12 [INF] Request finished HTTP/2 GET https://localhost:7101/Account/Register - 200 null text/html; charset=utf-8 57.7781ms
+2026-07-24 01:55:12 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 01:55:12 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 01:55:12 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 2.561ms
+2026-07-24 01:55:12 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 17.485ms
+2026-07-24 01:55:34 [INF] Request starting HTTP/2 POST https://localhost:7101/Account/Register - multipart/form-data; boundary=----WebKitFormBoundaryvYdOAgNBgB3oDpNE 890
+2026-07-24 01:55:34 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:55:34 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(MVCAuthenticationDemo.ViewModels.RegisterViewModel) on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:55:34 [INF] Executing ContentResult with HTTP Response ContentType of text/plain; charset=utf-8
+2026-07-24 01:55:34 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo) in 36.7929ms
+2026-07-24 01:55:34 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:55:34 [INF] Request finished HTTP/2 POST https://localhost:7101/Account/Register - 200 11 text/plain; charset=utf-8 54.7693ms
+2026-07-24 01:59:24 [INF] Application Starting...
+2026-07-24 01:59:25 [INF] User profile is available. Using 'C:\Users\seeni\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-24 01:59:25 [INF] Now listening on: https://localhost:7101
+2026-07-24 01:59:25 [INF] Now listening on: http://localhost:5273
+2026-07-24 01:59:25 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-24 01:59:25 [INF] Hosting environment: Development
+2026-07-24 01:59:25 [INF] Content root path: C:\Users\seeni\source\repos\MVCAuthenticationDemo\MVCAuthenticationDemo
+2026-07-24 01:59:26 [INF] Request starting HTTP/2 GET https://localhost:7101/ - null null
+2026-07-24 01:59:26 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 01:59:26 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:59:26 [INF] Login page opened.
+2026-07-24 01:59:26 [INF] Executing ViewResult, running view Login.
+2026-07-24 01:59:26 [INF] Executed ViewResult - view Login executed in 155.6113ms.
+2026-07-24 01:59:26 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo) in 304.0482ms
+2026-07-24 01:59:26 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 01:59:26 [INF] Request finished HTTP/2 GET https://localhost:7101/ - 200 null text/html; charset=utf-8 491.5042ms
+2026-07-24 01:59:26 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 01:59:26 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 01:59:26 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 5.9688ms
+2026-07-24 01:59:26 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 34.5366ms
+2026-07-24 01:59:28 [INF] Request starting HTTP/2 GET https://localhost:7101/Account/Register - null null
+2026-07-24 01:59:28 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:59:28 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:59:28 [INF] Register page opened.
+2026-07-24 01:59:28 [INF] Executing ViewResult, running view Register.
+2026-07-24 01:59:28 [INF] Executed ViewResult - view Register executed in 41.6504ms.
+2026-07-24 01:59:28 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo) in 59.94ms
+2026-07-24 01:59:28 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:59:28 [INF] Request finished HTTP/2 GET https://localhost:7101/Account/Register - 200 null text/html; charset=utf-8 76.892ms
+2026-07-24 01:59:28 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 01:59:28 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 01:59:28 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 1.1057ms
+2026-07-24 01:59:28 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 13.2544ms
+2026-07-24 01:59:46 [INF] Request starting HTTP/2 POST https://localhost:7101/Account/Register - multipart/form-data; boundary=----WebKitFormBoundaryr1NHvXdAzSrMVysD 226246
+2026-07-24 01:59:46 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:59:46 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(MVCAuthenticationDemo.ViewModels.RegisterViewModel) on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:59:48 [INF] Executed DbCommand (64ms) [Parameters=[@__registerViewModel_Email_0='?' (Size = 100)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Email], [u].[Name], [u].[PasswordHash], [u].[ProfileImage], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Email] = @__registerViewModel_Email_0
+2026-07-24 01:59:49 [INF] Executed DbCommand (9ms) [Parameters=[@p0='?' (Size = 100), @p1='?' (Size = 100), @p2='?' (Size = 4000), @p3='?' (Size = 4000), @p4='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Users] ([Email], [Name], [PasswordHash], [ProfileImage], [Role])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3, @p4);
+2026-07-24 01:59:49 [INF] New user saved into database. Email : abcd4@gmail.com
+2026-07-24 01:59:49 [INF] Executing RedirectResult, redirecting to /.
+2026-07-24 01:59:49 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo) in 2764.2656ms
+2026-07-24 01:59:49 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 01:59:49 [INF] Request starting HTTP/2 GET https://localhost:7101/ - null null
+2026-07-24 01:59:49 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 01:59:49 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 01:59:49 [INF] Login page opened.
+2026-07-24 01:59:49 [INF] Executing ViewResult, running view Login.
+2026-07-24 01:59:49 [INF] Request finished HTTP/2 POST https://localhost:7101/Account/Register - 302 null null 2805.0772ms
+2026-07-24 01:59:49 [INF] Executed ViewResult - view Login executed in 3.2828ms.
+2026-07-24 01:59:49 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo) in 3.8958ms
+2026-07-24 01:59:49 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 01:59:49 [INF] Request finished HTTP/2 GET https://localhost:7101/ - 200 null text/html; charset=utf-8 6.4124ms
+2026-07-24 01:59:49 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 01:59:49 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 01:59:49 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 0.6878ms
+2026-07-24 01:59:49 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 12.5009ms
+2026-07-24 02:00:01 [INF] Request starting HTTP/2 POST https://localhost:7101/ - application/x-www-form-urlencoded 222
+2026-07-24 02:00:01 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 02:00:01 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(MVCAuthenticationDemo.ViewModels.LoginViewModel) on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 02:00:01 [INF] Executed DbCommand (4ms) [Parameters=[@__loginViewModel_Email_0='?' (Size = 100)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Email], [u].[Name], [u].[PasswordHash], [u].[ProfileImage], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Email] = @__loginViewModel_Email_0
+2026-07-24 02:00:02 [INF] User credentials verified successfully. Email : abcd4@gmail.com
+2026-07-24 02:00:02 [INF] AuthenticationScheme: Cookies signed in.
+2026-07-24 02:00:02 [INF] User Logged In Successfully. Email : abcd4@gmail.com
+2026-07-24 02:00:02 [INF] Executing RedirectResult, redirecting to /Account/UserProfile.
+2026-07-24 02:00:02 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo) in 484.7743ms
+2026-07-24 02:00:02 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 02:00:02 [INF] Request finished HTTP/2 POST https://localhost:7101/ - 302 null null 497.9697ms
+2026-07-24 02:00:02 [INF] Request starting HTTP/2 GET https://localhost:7101/Account/UserProfile - null null
+2026-07-24 02:00:02 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.UserProfile (MVCAuthenticationDemo)'
+2026-07-24 02:00:02 [INF] Route matched with {action = "UserProfile", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult UserProfile() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 02:00:02 [INF] Executing ViewResult, running view UserProfile.
+2026-07-24 02:00:02 [INF] Executed ViewResult - view UserProfile executed in 7.4618ms.
+2026-07-24 02:00:02 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.UserProfile (MVCAuthenticationDemo) in 8.8009ms
+2026-07-24 02:00:02 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.UserProfile (MVCAuthenticationDemo)'
+2026-07-24 02:00:02 [INF] Request finished HTTP/2 GET https://localhost:7101/Account/UserProfile - 200 null text/html; charset=utf-8 16.9558ms
+2026-07-24 02:00:02 [INF] Request starting HTTP/2 GET https://localhost:7101/ProfileImages/ebdcf5dd-798a-48ce-94f8-0a2dd0807b52.png - null null
+2026-07-24 02:00:02 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 02:00:02 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 02:00:02 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 0.6651ms
+2026-07-24 02:00:02 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 6.8446ms
+2026-07-24 02:00:02 [INF] Sending file. Request path: '/ProfileImages/ebdcf5dd-798a-48ce-94f8-0a2dd0807b52.png'. Physical path: 'C:\Users\seeni\source\repos\MVCAuthenticationDemo\MVCAuthenticationDemo\wwwroot\ProfileImages\ebdcf5dd-798a-48ce-94f8-0a2dd0807b52.png'
+2026-07-24 02:00:02 [INF] Request finished HTTP/2 GET https://localhost:7101/ProfileImages/ebdcf5dd-798a-48ce-94f8-0a2dd0807b52.png - 200 225353 image/png 35.446ms
+2026-07-24 02:02:07 [INF] Request starting HTTP/2 GET https://localhost:7101/Account/Logout - null null
+2026-07-24 02:02:07 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Logout (MVCAuthenticationDemo)'
+2026-07-24 02:02:07 [INF] Route matched with {action = "Logout", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Logout() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 02:02:07 [INF] User Logged Out. Email : abcd4@gmail.com
+2026-07-24 02:02:07 [INF] AuthenticationScheme: Cookies signed out.
+2026-07-24 02:02:07 [INF] Executing RedirectResult, redirecting to /.
+2026-07-24 02:02:07 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Logout (MVCAuthenticationDemo) in 6.8922ms
+2026-07-24 02:02:07 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Logout (MVCAuthenticationDemo)'
+2026-07-24 02:02:07 [INF] Request finished HTTP/2 GET https://localhost:7101/Account/Logout - 302 null null 19.8895ms
+2026-07-24 02:02:07 [INF] Request starting HTTP/2 GET https://localhost:7101/ - null null
+2026-07-24 02:02:07 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 02:02:07 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 02:02:07 [INF] Login page opened.
+2026-07-24 02:02:07 [INF] Executing ViewResult, running view Login.
+2026-07-24 02:02:07 [INF] Executed ViewResult - view Login executed in 4.4521ms.
+2026-07-24 02:02:07 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo) in 5.0448ms
+2026-07-24 02:02:07 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 02:02:07 [INF] Request finished HTTP/2 GET https://localhost:7101/ - 200 null text/html; charset=utf-8 6.8882ms
+2026-07-24 02:02:07 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 02:02:07 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 02:02:07 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 0.5076ms
+2026-07-24 02:02:07 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 8.6128ms
+2026-07-24 02:02:13 [INF] Request starting HTTP/2 GET https://localhost:7101/Account/Register - null null
+2026-07-24 02:02:13 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 02:02:13 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 02:02:13 [INF] Register page opened.
+2026-07-24 02:02:13 [INF] Executing ViewResult, running view Register.
+2026-07-24 02:02:13 [INF] Executed ViewResult - view Register executed in 2.6952ms.
+2026-07-24 02:02:13 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo) in 3.316ms
+2026-07-24 02:02:13 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Register (MVCAuthenticationDemo)'
+2026-07-24 02:02:13 [INF] Request finished HTTP/2 GET https://localhost:7101/Account/Register - 200 null text/html; charset=utf-8 5.3159ms
+2026-07-24 02:02:13 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 02:02:13 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 02:02:13 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 0.4022ms
+2026-07-24 02:02:13 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 5.8215ms
+2026-07-24 02:10:35 [INF] Request starting HTTP/2 GET https://localhost:7101/ - null null
+2026-07-24 02:10:35 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 02:10:35 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 02:10:35 [INF] Login page opened.
+2026-07-24 02:10:35 [INF] Executing ViewResult, running view Login.
+2026-07-24 02:10:35 [INF] Executed ViewResult - view Login executed in 3.4467ms.
+2026-07-24 02:10:35 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo) in 4.3505ms
+2026-07-24 02:10:35 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 02:10:35 [INF] Request finished HTTP/2 GET https://localhost:7101/ - 200 null text/html; charset=utf-8 11.3433ms
+2026-07-24 02:10:35 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 02:10:35 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 0.4042ms
+2026-07-24 02:10:47 [INF] Request starting HTTP/2 POST https://localhost:7101/ - application/x-www-form-urlencoded 222
+2026-07-24 02:10:47 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 02:10:47 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(MVCAuthenticationDemo.ViewModels.LoginViewModel) on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 02:10:47 [INF] Executed DbCommand (15ms) [Parameters=[@__loginViewModel_Email_0='?' (Size = 100)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Email], [u].[Name], [u].[PasswordHash], [u].[ProfileImage], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Email] = @__loginViewModel_Email_0
+2026-07-24 02:10:47 [WRN] Login failed. Email not found : abcd3@gmail.com
+2026-07-24 02:10:47 [WRN] Invalid Login Attempt. Email : abcd3@gmail.com
+2026-07-24 02:10:47 [INF] Executing ViewResult, running view Login.
+2026-07-24 02:10:47 [INF] Executed ViewResult - view Login executed in 4.6429ms.
+2026-07-24 02:10:47 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo) in 129.2649ms
+2026-07-24 02:10:47 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 02:10:47 [INF] Request finished HTTP/2 POST https://localhost:7101/ - 200 null text/html; charset=utf-8 132.0294ms
+2026-07-24 02:10:47 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 02:10:47 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 02:10:47 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 0.3828ms
+2026-07-24 02:10:47 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 7.848ms
+2026-07-24 02:10:58 [INF] Request starting HTTP/2 POST https://localhost:7101/ - application/x-www-form-urlencoded 222
+2026-07-24 02:10:58 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 02:10:58 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(MVCAuthenticationDemo.ViewModels.LoginViewModel) on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 02:10:58 [INF] Executed DbCommand (3ms) [Parameters=[@__loginViewModel_Email_0='?' (Size = 100)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Email], [u].[Name], [u].[PasswordHash], [u].[ProfileImage], [u].[Role]
+FROM [Users] AS [u]
+WHERE [u].[Email] = @__loginViewModel_Email_0
+2026-07-24 02:10:58 [INF] User credentials verified successfully. Email : abcd4@gmail.com
+2026-07-24 02:10:58 [INF] AuthenticationScheme: Cookies signed in.
+2026-07-24 02:10:58 [INF] User Logged In Successfully. Email : abcd4@gmail.com
+2026-07-24 02:10:58 [INF] Executing RedirectResult, redirecting to /Account/UserProfile.
+2026-07-24 02:10:58 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo) in 236.1382ms
+2026-07-24 02:10:58 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 02:10:58 [INF] Request finished HTTP/2 POST https://localhost:7101/ - 302 null null 238.0795ms
+2026-07-24 02:10:58 [INF] Request starting HTTP/2 GET https://localhost:7101/Account/UserProfile - null null
+2026-07-24 02:10:58 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.UserProfile (MVCAuthenticationDemo)'
+2026-07-24 02:10:58 [INF] Route matched with {action = "UserProfile", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult UserProfile() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 02:10:58 [INF] Executing ViewResult, running view UserProfile.
+2026-07-24 02:10:58 [INF] Executed ViewResult - view UserProfile executed in 1.7799ms.
+2026-07-24 02:10:58 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.UserProfile (MVCAuthenticationDemo) in 2.5369ms
+2026-07-24 02:10:58 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.UserProfile (MVCAuthenticationDemo)'
+2026-07-24 02:10:58 [INF] Request finished HTTP/2 GET https://localhost:7101/Account/UserProfile - 200 null text/html; charset=utf-8 5.8651ms
+2026-07-24 02:10:59 [INF] Request starting HTTP/2 GET https://localhost:7101/ProfileImages/ebdcf5dd-798a-48ce-94f8-0a2dd0807b52.png - null null
+2026-07-24 02:10:59 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 02:10:59 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 0.6001ms
+2026-07-24 02:10:59 [INF] Request starting HTTP/2 GET https://localhost:7101/_vs/browserLink - null null
+2026-07-24 02:10:59 [INF] The file /ProfileImages/ebdcf5dd-798a-48ce-94f8-0a2dd0807b52.png was not modified
+2026-07-24 02:10:59 [INF] Request finished HTTP/2 GET https://localhost:7101/ProfileImages/ebdcf5dd-798a-48ce-94f8-0a2dd0807b52.png - 304 null image/png 3.8244ms
+2026-07-24 02:10:59 [INF] Request finished HTTP/2 GET https://localhost:7101/_vs/browserLink - 200 null text/javascript; charset=UTF-8 4.358ms
+2026-07-24 02:11:09 [INF] Request starting HTTP/2 GET https://localhost:7101/ - null null
+2026-07-24 02:11:09 [INF] Executing endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 02:11:09 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller MVCAuthenticationDemo.Controllers.AccountController (MVCAuthenticationDemo).
+2026-07-24 02:11:09 [INF] Login page opened.
+2026-07-24 02:11:09 [INF] Executing ViewResult, running view Login.
+2026-07-24 02:11:09 [INF] Executed ViewResult - view Login executed in 2.9661ms.
+2026-07-24 02:11:09 [INF] Executed action MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo) in 3.6684ms
+2026-07-24 02:11:09 [INF] Executed endpoint 'MVCAuthenticationDemo.Controllers.AccountController.Login (MVCAuthenticationDemo)'
+2026-07-24 02:11:09 [INF] Request finished HTTP/2 GET https://localhost:7101/ - 200 null text/html; charset=utf-8 8.8081ms
+2026-07-24 02:11:09 [INF] Request starting HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - null null
+2026-07-24 02:11:09 [INF] Request finished HTTP/2 GET https://localhost:7101/_framework/aspnetcore-browser-refresh.js - 200 14947 application/javascript; charset=utf-8 0.4824ms

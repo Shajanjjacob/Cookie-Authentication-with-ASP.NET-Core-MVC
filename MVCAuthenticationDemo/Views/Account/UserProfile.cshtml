@@ -1,0 +1,82 @@
+﻿@model MVCAuthenticationDemo.ViewModels.UserProfileViewModel
+
+@{
+    ViewData["Title"] = "User Profile";
+}
+
+<div class="container mt-5">
+
+    <div id="welcomeAlert"
+         class="alert alert-success text-center shadow">
+
+        <h4>Welcome to MVC Authentication Demo</h4>
+
+        <p class="mb-0">
+            Login Successful!
+        </p>
+
+    </div>
+
+    <div class="card shadow-lg mx-auto"
+         style="max-width:650px;">
+
+        <div class="card-body text-center">
+
+            @if (!string.IsNullOrEmpty(Model.ProfileImage))
+            {
+                <img src="~/ProfileImages/@Model.ProfileImage"
+                     class="rounded-circle border shadow"
+                     width="180"
+                     height="180" />
+            }
+            else
+            {
+                <img src="~/images/default-avatar.jpg"
+                     class="rounded-circle border shadow"
+                     width="180"
+                     height="180" />
+            }
+
+            <hr />
+
+            <table class="table table-bordered">
+
+                <tr>
+                    <th>Name</th>
+                    <td>@Model.Name</td>
+                </tr>
+
+                <tr>
+                    <th>Email</th>
+                    <td>@Model.Email</td>
+                </tr>
+
+                <tr>
+                    <th>Role</th>
+                    <td>@Model.Role</td>
+                </tr>
+
+            </table>
+
+            <a asp-action="Logout" class="btn btn-danger">
+                Logout
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+@section Scripts
+{
+    <script>
+
+        setTimeout(function () {
+
+            document.getElementById("welcomeAlert").style.display = "none";
+
+        },20000);
+
+    </script>
+}
